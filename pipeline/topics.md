@@ -1,0 +1,14 @@
+Candidate topics (verify each before making it):
+- Halifax Explosion Part 2: why nobody went to jail (Canada; Video 1 promised this)
+- Great Molasses Flood, Boston 1919
+- Tunguska event 1908
+- Dancing Plague, Strasbourg 1518 (figures disputed)
+- Christmas Truce 1914
+- Great Stink of London 1858
+- Montreal 1885 smallpox riots
+- Avro Arrow
+- The Emu War, Australia 1932
+- Project Habakkuk (ice aircraft carrier), WWII
+- Cadaver Synod 897
+- Tulip mania (check myths vs facts)
+- The Carrington Event 1859
