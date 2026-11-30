@@ -19,3 +19,10 @@ Owner: Ayoub. Goal: one sourced vertical history short per day (global topics, n
 ## Rules
 - Never invent facts, quotes or countdowns. Never draw a likeness of a real person. No photos unless public domain and saved by Ayoub.
 - Metricool free plan: 20 posts per month. Check how many are already scheduled before adding more.
+
+## Photos (network access is now open)
+- pipeline/photos.py: commons_search(query) (Wikimedia Commons, public-domain/CC0 only), nasa_search(query), download(url), photo_card(img, caption=, credit=, rot=) -> tilted sepia paper card with typed caption and credit line. Copy it next to build.py and `from photos import *`.
+- Use 3 to 6 photos per video as tilted cards over the vintage map (Ken Burns push, cut every 3-5 s). Always show the credit line ("Photo: <source>, public domain").
+- Wikimedia rate-limits the shared proxy (HTTP 429): photos.py backs off and retries; also try archive.org and NASA. Download all photos once at the start into a cache folder, not per frame.
+- Only places, ships, documents, objects, events. NEVER download or show portraits of public figures. If no good public-domain photo exists for a beat, fall back to the map or typed paper card and keep going.
+- Verify the license on the Commons file page when in doubt. Skip anything not clearly public domain or CC0.
