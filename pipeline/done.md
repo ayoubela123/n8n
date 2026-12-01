@@ -1,4 +1,5 @@
 Halifax Explosion (Coleman) - posted 2026-11-28
 Operation Mincemeat - posted 2026-11-29
 Halifax Explosion Part 2: why nobody went to jail - posted 2026-11-29
-Mary Celeste ghost ship (the warm breakfast myth) - scheduled 2026-12-01
+Mary Celeste ghost ship (the warm breakfast myth) - posted 2026-11-30
+Buto (Egypt): 2,600-year-old building found with satellite radar + ERT, sand foundation - scheduled 2026-12-01
