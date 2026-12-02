@@ -1,40 +1,38 @@
-# Strategy (last updated 2026-12-01, about 14:00 Toronto)
+# Strategy (last updated 2026-12-02, about 14:15 Toronto)
 
-Data source: Metricool, last 30 days. The channel is only days old: 4 published videos, tiny samples. Treat everything below as early signals, not conclusions.
+Data source: Metricool, last 30 days (channel started 2026-11-28). 5 videos published, tiny samples. Treat everything as early signals, not conclusions.
 
 ## Videos
-| Video | Posted | Length | TikTok views / likes / avg watch | Facebook views / likes / avg watch | YouTube | Style / hook |
+| Video | Posted | Length | TikTok views / likes / comments / shares / avg watch | Facebook Reel views / likes / avg watch | YouTube | Style / hook |
 |---|---|---|---|---|---|---|
-| Halifax (Coleman) | 11-28 21:15 | 61 s | 206 / 8 / 16.0 s | 219 / 0 / 16 s | not reported yet | human story, "a dispatcher stayed at his desk" |
-| Operation Mincemeat | 11-29 15:52 | 65 s | 196 / 4 / 7.9 s | 273 / 4 / 12 s | not reported yet | map + dossier, "floated a dead man onto a beach" |
-| Halifax Part 2 | 11-29 15:53 | 60 s | 186 / 4 / 11.7 s | 237 / 0 / 1 s | not reported yet | sequel, "Part 2: why nobody went to jail" |
-| Mary Celeste | 11-30 22:25 | n/a | not reported yet | 195 / 0 / 7 s | not reported yet | ghost-ship mystery, myth check |
-| Buto buried building | 12-01 18:30 | 48 s | - | - | - | new discovery, photo cards + depth cross-section |
+| Halifax (Coleman) | 11-28 | 61 s | 212 / 8 / 0 / 0 / 13 s (21%) | 219 / 0 / 16 s | no data | human story, one named man at his desk |
+| Operation Mincemeat | 11-29 | 65 s | 197 / 4 / 0 / 0 / 15 s (23%) | 273 / 4 / 12 s | no data | map + dossier, spy trick |
+| Halifax Part 2 | 11-29 | 60 s | 189 / 4 / 0 / 0 / 10 s (17%) | 237 / 1 / 1 s | no data | "Part 2" opening |
+| Mary Celeste | 11-30 | 58 s | 13 / 1 / 0 / 0 / 12 s (21%) (very low, maybe still counting) | 195 / 0 / 7 s | no data | ghost-ship myth check |
+| Buto buried building | 12-01 | 47 s | 309 / 10 / 1 / 1 / 13 s (28%) | not reported yet | no data | new discovery, photo cards |
+| Chicago Pile-1 (this run) | 12-02 | 60 s | - | - | - | anniversary (84 years today), photo cards + documents, graph scene, typed phone call |
 
-Comments and shares: none recorded. Followers: TikTok 3, Facebook 1, YouTube: Metricool shows 0 / no per-video data yet.
+YouTube: Metricool returns 0 subscribers, 0 views and no per-video rows for the channel so far (may lag or not be reporting Shorts). Followers: TikTok 3, Facebook 1.
 
-## Early signals
-- Retention is the main problem: average watch is 1-16 s on 60-65 s videos. TikTok full-watch rate is near zero.
-- Holding best so far: the story about one named person with an immediate stake (Coleman, 16 s on both networks). One video only.
-- Weakest: opening on "Part 2" (Facebook 1 s) - but it also went out one minute after Mincemeat, so the cause is not isolated. Avoid both: no "Part 2" openings, never two posts back to back.
-- Views per network are flat (about 190-270) for every topic: no topic winner yet.
-- Posting time: not enough data of our own. Metricool's general estimate for Tue: YouTube peaks about 16:00, TikTok 10:00 and 18:00, Facebook 10:00-12:00 (18:00 close). Keep 18:30.
-
-## Outside observations (not our data)
-- Forgotten History (via vidIQ, 2026-11-30): about one upload a day, median Short 56 s; sampled Shorts of 25-44 s had ~12-13k views, a 2:30 one ~1.6k. Small sample.
-- Could not get per-video numbers for History Bypass or See U in History.
+## Patterns (early, small samples)
+- Best so far on TikTok: Buto (309 views, 10 likes, the first and only comment and share, highest watch share 28%). It is the shortest (47 s), a "new discovery" with real photos and a closing question.
+- Average watch is still only 10-16 s on every video, so retention is the main problem. Watch share is a little better on the shorter video.
+- Weakest: opening on "Part 2" (17% watch on TikTok, 1 s on Facebook). Avoid.
+- Views are flat (about 190-310) for every topic: no topic type has won yet. Facebook shows 195-273 per Reel with almost no likes.
+- Posting time: Metricool's estimate for Wednesday: YouTube peaks 16:00 (18:00 still high), TikTok 10:00 and 18:00, Facebook 10:00-12:00 (18:00 still high). Our own data is too thin; keep 18:30 and never two posts within hours of each other.
+- Outside observation (vidIQ, Forgotten History): Shorts of 25-44 s did better than 2:30 ones. Small sample, not our data.
 
 ## Next experiments
-1. Length 48 s (Buto) vs 60-65 s: compare average watch % after 3-4 days. Then try 30-40 s.
-2. Topic type: "new discovery" (Buto) vs disaster / spy / mystery.
-3. End on a question to the viewer (Buto) and see whether comments appear.
-4. Next video: a different type again, e.g. a human-story hook with one named person; anniversaries.
+1. Length: Buto 47 s vs Pile-1 60 s vs the older 58-65 s ones. Next video: aim 40-50 s.
+2. Topic type: discovery (Buto), human story (Halifax), spy (Mincemeat), mystery (Mary Celeste), science anniversary (Pile-1). Compare after 3-4 days.
+3. End on a question (Buto, Pile-1) and see whether comments appear.
+4. Time-pegged "today" hook (Pile-1: "84 years ago today") vs undated hooks.
 
-## Monetisation tracker
-| Goal | Now (2026-12-01) |
+## Monetisation tracker (2026-12-02)
+| Goal | Now |
 |---|---|
 | YouTube subscribers (500 / 1,000) | 0 reported by Metricool (may lag) |
-| Public Shorts views, last 90 days (3M / 10M) | not reported yet by Metricool |
-| Public uploads, last 90 days (3) | 4 published (5th scheduled) - met |
-| Facebook Content Monetization | status unknown (check Meta Business Suite); 1 follower, 924 Reel views on the first 3 Reels + 195 on the 4th |
+| Public Shorts views, last 90 days (3M / 10M) | not reported by Metricool; far below target on any network (~1,000 on TikTok + ~950 on Facebook) |
+| Public uploads, last 90 days (3) | 5 published, met |
+| Facebook Content Monetization | status unknown, check Meta Business Suite; 1 follower |
 | TikTok Creator Rewards | not available in Canada |
