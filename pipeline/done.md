@@ -4,3 +4,4 @@ Halifax Explosion Part 2: why nobody went to jail - posted 2026-11-29
 Mary Celeste ghost ship (the warm breakfast myth) - posted 2026-11-30
 Buto (Egypt): 2,600-year-old building found with satellite radar + ERT, sand foundation - scheduled 2026-12-01
 Chicago Pile-1: first nuclear reactor under Stagg Field (84th anniversary) - scheduled 2026-12-02
+Great Smog of London 1952 (74th anniversary week, 5-9 Dec) - scheduled 2026-12-03
