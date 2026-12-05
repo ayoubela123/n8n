@@ -6,3 +6,4 @@ Buto (Egypt): 2,600-year-old building found with satellite radar + ERT, sand fou
 Chicago Pile-1: first nuclear reactor under Stagg Field (84th anniversary) - scheduled 2026-12-02
 Great Smog of London 1952 (74th anniversary week, 5-9 Dec) - scheduled 2026-12-03
 Flight 19 + the PBM rescue plane, 1945 (81st anniversary) - scheduled 2026-12-04
+Blue Marble (Apollo 17, 7 Dec 1972): the original frame had the South Pole on top - scheduled 2026-12-05
