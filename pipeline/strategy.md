@@ -19,7 +19,7 @@ Data source: Metricool, last 30 days (channel started 2026-11-28). 10 videos pub
 
 ## Patterns (early, small samples)
 - Wins: Buto (new discovery) has the most TikTok views (359). Great Smog has the most shares (3) and ties for the longest average watch (16 s).
-- 96-100% of TikTok views on these videos came from the For You feed (87.5-99% on the first ones), so each video is judged on its own.
+- 87.5-100% of TikTok views on every video came from the For You feed, so each video is judged on its own.
 - Retention is the main problem: full-watch rate about 0.1% or less. Length alone has not fixed it.
 - Facebook is flat at 187-276 views per Reel whatever the topic.
 - Mary Celeste (14) and Flight 19 (2) are TikTok outliers; cause unknown.
