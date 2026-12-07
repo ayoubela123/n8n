@@ -1,6 +1,6 @@
-# Strategy (last updated 2026-12-06, about 14:45 Toronto)
+# Strategy (last updated 2026-12-07, about 14:15 Toronto)
 
-Data source: Metricool, last 30 days (channel started 2026-11-28). 9 videos published, tiny samples: early signals only.
+Data source: Metricool, last 30 days (channel started 2026-11-28). 10 videos published, tiny samples: early signals only.
 
 ## Videos
 | Video | Posted | Length | TikTok views / likes / comments / shares / avg watch | Facebook Reel views / likes / avg watch | YouTube | Style / hook |
@@ -13,32 +13,34 @@ Data source: Metricool, last 30 days (channel started 2026-11-28). 9 videos publ
 | Chicago Pile-1 | 12-02 | 59 s | 208 / 6 / 0 / 0 / 16 s | 193 / 1 / 8 s | " | anniversary, documents + graph |
 | Great Smog 1952 | 12-03 | 45 s | 249 / 10 / 0 / 3 / 16 s | 187 / 1 / 7 s | " | anniversary, fog look |
 | Flight 19 | 12-04 | 55 s | 2 / 0 / 0 / 0 / 5 s (check TikTok) | 195 / 0 / 4 s | " | mystery, radar look |
-| Blue Marble | 12-05 | 44 s | 242 / 5 / 0 / 0 / 11 s | 207 / 0 / 12 s (under a day old) | " | "upside down", space look |
-| Ann Francis padlock | 12-06 (scheduled) | 45 s | - | - | - | new discovery, "code cracked", brass lock |
+| Blue Marble | 12-05 | 44 s | 242 / 5 / 0 / 0 / 11 s | 207 / 1 / 12 s | " | "upside down", space look |
+| Ann Francis padlock | 12-06 | 45 s | not in analytics yet | not in analytics yet | " | new discovery, brass lock |
+| Pearl Harbor radar | 12-07 (scheduled) | 45 s | - | - | - | same-day anniversary, "don't worry about it", light plotting paper |
 
 ## Patterns (early, small samples)
-- Wins: Buto (new discovery) has the most TikTok views (359). Great Smog has the most shares (3) and 16 s average watch.
-- 44-47 s videos have not clearly beaten longer ones on watch time (11-16 s against 10-16 s); as a share of length they look slightly better.
-- Blue Marble experiment: A-or-B ending brought 0 comments so far and 11 s watch. No win yet (still fresh).
-- Retention is the main problem: full-watch rate well under 1%.
+- Wins: Buto (new discovery) has the most TikTok views (359). Great Smog has the most shares (3) and ties for the longest average watch (16 s).
+- 96-100% of TikTok views on these videos came from the For You feed (87.5-99% on the first ones), so each video is judged on its own.
+- Retention is the main problem: full-watch rate about 0.1% or less. Length alone has not fixed it.
 - Facebook is flat at 187-276 views per Reel whatever the topic.
 - Mary Celeste (14) and Flight 19 (2) are TikTok outliers; cause unknown.
-- Posting time: Metricool Sunday TikTok estimate peaks 10:00, 12:00, 18:00-19:00. Keep 18:30.
+- Comments are almost zero (1 in total); question endings have not worked yet.
+- Posting time: Metricool Monday TikTok estimate peaks at 18:00 (1096), then 10:00 and 12:00. Keep 18:30.
 
 ## Next experiments
-1. Padlock: does a second "new discovery" beat 300 TikTok views (like Buto)? Does "comment your guess" bring comments?
-2. Keep 35-45 s. Try a version under 35 s.
-3. Candidates held: Pearl Harbor radar warning (7 Dec), Gribshunden chain mail, Norway porcelain wreck.
-4. Ayoub: check YouTube Studio (no per-video YouTube data in Metricool) and the Flight 19 TikTok.
+1. Pearl Harbor: does a same-day, world-famous anniversary with the verdict on frame 0 beat 359 TikTok views and 16 s watch?
+2. Make a true under-35 s video (not yet tested; today is 45 s).
+3. Compare padlock (2nd new discovery) with Buto once its numbers arrive.
+4. Candidates held: Maya royal tombs found in Guatemala (Dec 2026 news), Galileo forgotten telescope manuscript, Marconi 12 Dec 1901, Agatha Christie 1926 disappearance.
+5. Ayoub: check YouTube Studio (no per-video YouTube data in Metricool) and the Flight 19 TikTok.
 
-## Monetisation tracker (2026-12-06)
+## Monetisation tracker (2026-12-07)
 | Goal | Now |
 |---|---|
-| YouTube subscribers (500 / 1,000) | Metricool reading 14 on 12-05 (earlier run recorded 0; verify in Studio) |
-| Public Shorts views, last 90 days (3M / 10M) | Metricool daily views seen: 88 across 4 days, incomplete. Not counting for YouTube: TikTok about 1,680, Facebook about 1,910 |
-| Public uploads, last 90 days (3) | 9 published, met |
+| YouTube subscribers (500 / 1,000) | 14 (last Metricool reading, 12-05; verify in Studio) |
+| Public Shorts views, last 90 days (3M / 10M) | Metricool YouTube daily views seen: 88, incomplete (check Studio). Not counting for YouTube: TikTok about 1,680, Facebook about 1,910 |
+| Public uploads, last 90 days (3) | 10 published, met |
 | Facebook Content Monetization | status unknown, check Meta Business Suite |
 | TikTok Creator Rewards | not available in Canada; 5 followers |
 
 ## Plan limit
-Metricool free = 20 posts per month. December: 6 used with the padlock. At one a day the limit is reached on 20 December.
+Metricool free = 20 posts per month. December: 7 used with Pearl Harbor. At one a day the limit is reached on 20 December.
