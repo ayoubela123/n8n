@@ -9,3 +9,4 @@ Flight 19 + the PBM rescue plane, 1945 (81st anniversary) - scheduled 2026-12-04
 Blue Marble (Apollo 17, 7 Dec 1972): the original frame had the South Pole on top - scheduled 2026-12-05
 Ann Francis padlock: 400-year-old shipwreck combination lock code (ANCE) read by CT scan, wreck of 28 Dec 1583, Wales - scheduled 2026-12-06
 Pearl Harbor radar warning at Opana, "Don't worry about it" (85th anniversary, 7 Dec 1941) - scheduled 2026-12-07
+Colosseum 'ghost inscription': new Warwick laser scans suggest it named Domitian, not Titus (news, Dec 2026) - scheduled 2026-12-08
