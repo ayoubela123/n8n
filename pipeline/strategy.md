@@ -44,3 +44,10 @@ Data source: Metricool, last 30 days (channel started 2026-11-28). 10 videos pub
 
 ## Plan limit
 Metricool free = 20 posts per month. December: 7 used with Pearl Harbor. At one a day the limit is reached on 20 December.
+
+## PIVOT 2026-12-07: retention first (decided after Ayoub asked why YouTube has no views)
+Evidence: YouTube daily views in Metricool total about 88 over Nov 29 to Dec 4, versus about 1,700 on TikTok and 1,900 on Facebook. Average watch is 5-16 s on 45-65 s videos; full-watch about 0.1%. YouTube tests each new Short on a small seed audience and stops pushing it when viewers swipe away or leave early; a new channel has no history to fall back on.
+Changes now in the daily task: 25-35 s videos; hook in frame 0 and the first sentence; picture change every 2.5 s; final line loops to the first; no "Part 2" or title-card openings; search-style YouTube titles; alternate FORMAT A (single-object punch, 20-30 s) and FORMAT B (multi-card documentary, 30-40 s). The reviewer task now expects 25-40 s.
+Test window: Dec 8 to Dec 28. Compare average watch as a % of length for new short videos against the 10 old ones.
+CHECKPOINT 2026-12-28: if no video has passed 1,000 views on any network and average watch is under 40% of length, recommend a change of angle (niche or format) instead of repeating.
+Optional for Ayoub: YouTube Studio > Analytics > Reach, "Viewed vs swiped away" and impressions would show exactly where YouTube stops.
