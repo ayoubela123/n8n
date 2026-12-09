@@ -10,3 +10,8 @@ Blue Marble (Apollo 17, 7 Dec 1972): the original frame had the South Pole on to
 Ann Francis padlock: 400-year-old shipwreck combination lock code (ANCE) read by CT scan, wreck of 28 Dec 1583, Wales - scheduled 2026-12-06
 Pearl Harbor radar warning at Opana, "Don't worry about it" (85th anniversary, 7 Dec 1941) - scheduled 2026-12-07
 Colosseum 'ghost inscription': new Warwick laser scans suggest it named Domitian, not Titus (news, Dec 2026) - scheduled 2026-12-08
+
+## Napoleon series (Dec 8) - DO NOT PICK NAPOLEON TOPICS AGAIN
+- Part 1: "Napoleon was not short" - origins to Army of Italy (scheduled Dec 9 18:30)
+- Part 2: Italian campaign 1796-97, speech myth, Lodi, Arcole, Campo Formio, looted art (scheduled Dec 10 18:30)
+- Built with Remotion (/usr/bin/google-chrome, --concurrency=2) + numpy sound design; Kokoro voice. No Napoleon likeness used (bicorne silhouette, maps, documents, quote cards).
