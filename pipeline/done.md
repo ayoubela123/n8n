@@ -15,3 +15,4 @@ Colosseum 'ghost inscription': new Warwick laser scans suggest it named Domitian
 - Part 1: "Napoleon was not short" - origins to Army of Italy (scheduled Dec 9 18:30)
 - Part 2: Italian campaign 1796-97, speech myth, Lodi, Arcole, Campo Formio, looted art (scheduled Dec 10 18:30)
 - Built with Remotion (/usr/bin/google-chrome, --concurrency=2) + numpy sound design; Kokoro voice. No Napoleon likeness used (bicorne silhouette, maps, documents, quote cards).
+Marconi first transatlantic radio signal, Signal Hill 12 Dec 1901 (125th anniversary): "3 clicks, only 2 men heard them", doubts (Kemp only witness, Belrose 1995) - scheduled 2026-12-10 (Napoleon Part 2 was not in Metricool for this slot)

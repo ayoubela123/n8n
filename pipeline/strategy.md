@@ -1,49 +1,54 @@
-# Strategy (last updated 2026-12-08, about 14:10 Toronto)
+# Strategy (last updated 2026-12-10, about 14:15 Toronto)
 
 Data source: Metricool, last 30 days (channel started 2026-11-28). Tiny samples: early signals only. Watch % = average watch / length.
 
 ## Videos
-| Video | Posted | Length | TikTok views / avg watch / % | Facebook views / avg watch / % | Ref beat | Format / hook |
-|---|---|---|---|---|---|---|
-| Halifax (Coleman) | 11-28 | 61 s | 216 / 10 s / 16% | 222 / 16 s / 26% | no | long, human story |
-| Operation Mincemeat | 11-29 | 65 s | 197 / 15 s / 23% | 276 / 12 s / 18% | no | long, spy dossier |
-| Halifax Part 2 | 11-29 | 60 s | 200 / 10 s / 17% | 240 / 8 s / 13% | no | long, "Part 2" opening |
-| Mary Celeste | 11-30 | 58 s | 14 / 15 s / 26% | 200 / 8 s / 14% | no | long, myth |
-| Buto building | 12-01 | 47 s | 359 / 13 s / 28% | 188 / 10 s / 21% | no | new discovery |
-| Chicago Pile-1 | 12-02 | 59 s | 208 / 16 s / 27% | 193 / 8 s / 14% | no | anniversary |
-| Great Smog | 12-03 | 45 s | 250 / 15 s / 33% | 187 / 7 s / 16% | no | anniversary |
-| Flight 19 | 12-04 | 55 s | 2 / 5 s / 9% | 195 / 4 s / 7% | no | mystery |
-| Blue Marble | 12-05 | 44 s | 256 / 11 s / 25% | 207 / 12 s / 27% | no | "upside down" |
-| Ann Francis padlock | 12-06 | 44 s | 158 / 26 s / 59% | not in analytics yet | no | new discovery, code puzzle |
-| Pearl Harbor radar | 12-07 | 44 s | 10 / 14 s / 32% (too early) | not in analytics yet | no | same-day anniversary |
-| Colosseum inscription | 12-08 | 29 s | - | - | YES (2: news headline, expert quote) | FORMAT A, news puzzle, loop ending |
+TikTok numbers updated 2026-12-10; Facebook from Metricool reels (Napoleon not in FB analytics yet).
+| Video | Posted | Length | TikTok views / avg watch / % | Facebook views / avg watch / % | Ref beat | Real footage | Format / hook |
+|---|---|---|---|---|---|---|---|
+| Halifax (Coleman) | 11-28 | 61 s | 219 / 10 s / 16% | 222 / 16 s / 26% | no | no | long, human story |
+| Operation Mincemeat | 11-29 | 65 s | 197 / 11 s / 17% | 276 / 12 s / 18% | no | no | long, spy dossier |
+| Halifax Part 2 | 11-29 | 60 s | 203 / 7 s / 12% | 240 / 8 s / 13% | no | no | long, "Part 2" opening |
+| Mary Celeste | 11-30 | 58 s | 14 / 13 s / 22% | 200 / 8 s / 14% | no | no | long, myth |
+| Buto building | 12-01 | 47 s | 360 / 13 s / 28% | 188 / 10 s / 21% | no | no | new discovery |
+| Chicago Pile-1 | 12-02 | 59 s | 208 / 15 s / 25% | 193 / 8 s / 14% | no | no | anniversary |
+| Great Smog | 12-03 | 45 s | 250 / 15 s / 33% | 187 / 7 s / 16% | no | no | anniversary |
+| Flight 19 | 12-04 | 55 s | 2 / 5 s / 9% | 195 / 4 s / 7% | no | no | mystery |
+| Blue Marble | 12-05 | 44 s | 260 / 17 s / 39% | 238 / 10 s / 23% | no | no | "upside down" |
+| Ann Francis padlock | 12-06 | 44 s | 158 / 26 s / 59% | 282 / 4 s / 9% | no | no | new discovery, code puzzle |
+| Pearl Harbor radar | 12-07 | 44 s | 11 / 13 s / 30% | 103 / 4 s / 9% | no | no | same-day anniversary |
+| Colosseum inscription | 12-08 | 29 s | 251 / 17 s / 59% | 180 / 7 s / 24% | YES (2) | no | FORMAT A, news puzzle, loop ending |
+| Napoleon Part 1 | 12-09 20:50 | ~45 s | 63 / 15 s / ~33% (1 day) | not yet | no | AI illustration | Remotion style, series |
+| Marconi 1901 | 12-10 | 35 s | - | - | YES (2: ETHW quote, WSHU headline) | YES (3 clips, ~6.8 s, 1946 PD film) | FORMAT B, anniversary + doubt, loop ending |
 
-No per-video YouTube rows in Metricool (all-videos connector is empty).
+No per-video YouTube rows in Metricool. YouTube subscribers: 15 (12-09/12-10). YouTube daily views rows only up to 12-02 (incomplete).
 
-## Patterns (early, small samples)
-- Best retention by far: padlock (59% on TikTok), a fresh discovery with an unanswered puzzle. One video, treat as a lead, not a rule.
-- Most TikTok views: Buto (359), also a fresh discovery.
-- Worst: Flight 19 (9% / 7%) and "Part 2" style openings.
-- Facebook flat at 187-276 views whatever the topic.
-- No video under 40 s and no reference beat has results yet. Colosseum is the first of both.
+## Patterns (early, small samples: one or two videos each, treat as leads)
+- Short video helps retention as a share of length: Colosseum (29 s) kept 59% on TikTok vs 12-39% for every 44-65 s video except the padlock. Facebook 24% for Colosseum vs 7-26% for the old ones.
+- Average of old 44-65 s videos: TikTok about 26% watched, Facebook about 16%. Colosseum (short + reference beats) is above both.
+- Reference beat yes (1 video): 59% TikTok / 24% FB. Reference beat no (12 videos): mean about 26% / 16%. One data point only.
+- Real footage: no data yet (Marconi is the first).
+- Napoleon (Remotion, ~45 s): 63 TikTok views and 15 s average after about a day, similar to the old long videos. Too early.
+- Reach still flat: no video above 400 views on any network. Worst: Flight 19, Pearl Harbor TikTok (11), "Part 2" openings.
+- Facebook flat at 100-280 views whatever the topic; Facebook average watch dropped to 4 s on 12-04, 12-06, 12-07.
 
 ## Next experiments
-1. Colosseum (A, 29 s, 2 reference beats): target above 40% watch on TikTok and Facebook.
-2. Next: FORMAT B (30-40 s multi-card), also a news puzzle if one exists, so format is the main difference.
-3. Candidates held: sea storm reveals marble horse head (Dec 7), Sahura pyramid burial chamber (Dec 4), Cartagena mass grave (sensitive), Marconi 12 Dec 1901.
-4. Ayoub: YouTube Studio "Viewed vs swiped away"; check Flight 19 TikTok.
+1. Marconi (B, 35 s, 2 reference beats, 3 real footage clips): compare with Colosseum (A, 29 s, no footage). Target above 40% watch.
+2. Next run: FORMAT A again (20-30 s), with real footage if the topic allows, to separate "short" from "footage".
+3. Candidates held: Amundsen at the South Pole (14 Dec 1911, 115th), Maya royal tombs in Guatemala (Tulane, Dec 2026 news), Saqqara tombs, Wright brothers 17 Dec 1903 (NASA/LoC film), Christmas Truce 1914.
+4. Ayoub: YouTube Studio "Viewed vs swiped away"; confirm whether Napoleon Part 2 will still be posted (it was not in Metricool on 12-10).
 
-## Monetisation tracker (2026-12-08)
+## Monetisation tracker (2026-12-10)
 | Goal | Now |
 |---|---|
-| YouTube subscribers (500 / 1,000) | 14 (last Metricool reading 12-05) |
-| Public Shorts views, 90 days (3M / 10M) | Metricool shows 88 daily views (no rows after 12-02, incomplete; check Studio) |
-| Public uploads, 90 days (3) | 11 published, met |
+| YouTube subscribers (500 / 1,000) | 15 |
+| Public Shorts views, 90 days (3M / 10M) | under 1,000 by Metricool's partial data (rows stop at 12-02; check Studio) |
+| Public uploads, 90 days (3) | 14 published, met |
 | Facebook Content Monetization | unknown, check Meta Business Suite |
 | TikTok Creator Rewards | not available in Canada |
 
 ## Plan limit
-Metricool free = 20 posts per month. December: 8 used with Colosseum. At one a day the limit is reached on 20 December, before the 28 December checkpoint.
+Metricool free = 20 posts per month. December: 10 used with Marconi (Dec 1-10, one a day). At one a day the limit is reached on 20 December, before the 28 December checkpoint.
 
 ## PIVOT 2026-12-07: retention first (decided after Ayoub asked why YouTube has no views)
 Evidence: YouTube daily views in Metricool total about 88 over Nov 29 to Dec 4, versus about 1,700 on TikTok and 1,900 on Facebook. Average watch is 5-16 s on 45-65 s videos; full-watch about 0.1%. YouTube tests each new Short on a small seed audience and stops pushing it when viewers swipe away or leave early; a new channel has no history to fall back on.
