@@ -16,3 +16,5 @@ Colosseum 'ghost inscription': new Warwick laser scans suggest it named Domitian
 - Part 2: Italian campaign 1796-97, speech myth, Lodi, Arcole, Campo Formio, looted art (scheduled Dec 10 18:30)
 - Built with Remotion (/usr/bin/google-chrome, --concurrency=2) + numpy sound design; Kokoro voice. No Napoleon likeness used (bicorne silhouette, maps, documents, quote cards).
 Marconi first transatlantic radio signal, Signal Hill 12 Dec 1901 (125th anniversary): "3 clicks, only 2 men heard them", doubts (Kemp only witness, Belrose 1995) - scheduled 2026-12-10 (Napoleon Part 2 was not in Metricool for this slot)
+Saint-Michel-de-Maurienne troop train, 12-13 Dec 1917 (109th anniversary): France's deadliest rail crash, kept quiet by the army - scheduled 2026-12-12
+PROMISED NEXT (teased at the end of the Maurienne video): Amundsen's letter left at the South Pole for Scott to forward (Dec 1911 / Jan 1912). Make it on the next free non-Napoleon slot, ideally 14 Dec (115th anniversary).

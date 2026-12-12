@@ -1,4 +1,24 @@
-# Strategy (last updated 2026-12-10, about 14:15 Toronto)
+# Strategy (last updated 2026-12-12, about 14:50 Toronto)
+
+## Update 2026-12-12 (Metricool, 30 days; watch % = average watch / length)
+| Video | Length | TikTok views / avg / % | Facebook views / avg / % |
+|---|---|---|---|
+| Padlock 12-06 | 44 s | 158 / 26 s / 59% | 291 / 4 s / 9% |
+| Colosseum 12-08 | 28 s | 270 / 16 s / 57% | 218 / 7 s / 25% |
+| Napoleon P1 12-09 | 64 s | 181 / 15 s / 23% | 212 / 13 s / 20% |
+| Marconi 12-10 | 34 s | 195 / 13 s / 38% | 213 / 7 s / 21% |
+| Napoleon P2 12-10 | 66 s | 155 / 11 s / 17% | 197 / 6 s / 9% |
+| Napoleon P3 12-11 | - | not in analytics yet | not in analytics yet |
+
+- The two videos of 34 s or less and under-30 s news format still hold better than the 64-66 s ones. Real footage (Marconi, 38% TikTok) did not beat the no-footage Colosseum (57%). One video each, so leads only.
+- Reach flat: best ever 360 TikTok views. No video over 1,000 on any network.
+- Maurienne (12-12, 55.6 s): slower storyteller pace with a same-day anniversary. It is longer than the best performers; compare its % with Marconi and Colosseum.
+- Next run: Amundsen's letter is promised at the end of the Maurienne video. Aim for 35-45 s.
+- Monetisation 12-12: YouTube subscribers 15 (latest row 12-10); Shorts views 90 d under 1,000 in Metricool's partial rows (check Studio); Facebook monetisation status unknown.
+- Metricool quota: 13 December posts including 12-12; 7 left.
+- Checkpoint 12-28: currently on course to trigger (no video over 1,000 views; typical watch well under 40%).
+
+## Earlier notes (2026-12-10)
 
 Data source: Metricool, last 30 days (channel started 2026-11-28). Tiny samples: early signals only. Watch % = average watch / length.
 
