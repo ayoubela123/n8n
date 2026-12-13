@@ -20,3 +20,12 @@ Rejected: archive.org 010074-001 (waves home movie) - no licence field, not used
 - Locomotive PLM 230C-2555.jpg; 28-8-23 locomotive P.L.M. (Agence Rol, Gallica btv1b53118684x)
 - Petit-Mont-Haut, trois poilus (Agence Rol, 1917)
 - Scotts Gruppe am Polheim-Zelt Amundsens.jpg (H. Bowers, Jan 1912)
+
+## Still images, Amundsen letter (short15, 2026-12-13); no moving footage used
+- Scotts Gruppe am Polheim-Zelt Amundsens.jpg (H. Bowers, 18 Jan 1912), Wikimedia Commons "Public domain"
+- Nla.pic-an23814300.jpeg (Amundsen party at the Pole, 14 Dec 1911), Wikimedia Commons "Public domain"
+- Ein entsetzlicher Ort.jpg (Edward Wilson sketch, Jan 1912), Wikimedia Commons "Public domain"
+- R. Amundsen, The South Pole vol. 2 (1912/1913), archive.org/details/southpoleaccount02amun, "NOT_IN_COPYRIGHT": plates and chart (PDF pages 65, 153, 163, 165, 183)
+- Victoria Daily Times, 9 March 1912, archive.org/details/victoriadailytimes19120309, page 1 (published before 1931, US public domain)
+- Map: Natural Earth land data (public domain) via world-atlas 2.0.2; Ross Ice Shelf outline hand-drawn, approximate
+- Rejected: "The Great White Silence" colourised upload on archive.org (restoration rights unclear)

@@ -1,4 +1,22 @@
-# Strategy (last updated 2026-12-12, about 14:50 Toronto)
+# Strategy (last updated 2026-12-13, about 14:45 Toronto)
+
+## Update 2026-12-13 (Metricool, 30 days; watch % = average watch / length)
+| Video | Length | TikTok views / avg / % | Facebook views / avg / % |
+|---|---|---|---|
+| Padlock 12-06 | 44 s | 158 / 26 s / 59% | 291 / 4 s / 9% |
+| Colosseum 12-08 | 28 s | 292 / 16 s / 57% | 218 / 7 s / 25% |
+| Napoleon P1 12-09 | 64 s | 182 / 15 s / 23% | 212 / 13 s / 20% |
+| Marconi 12-10 | 34 s | 204 / 13 s / 38% | 216 / 6 s / 18% |
+| Napoleon P2 12-10 | 66 s | 158 / 16 s / 24% | 206 / 5 s / 8% |
+| Napoleon P3 12-11 | 72 s | 166 / 17 s / 24% | 219 / 8 s / 11% |
+| Maurienne 12-13 | 55 s | not in analytics yet | not in analytics yet |
+
+- On TikTok the under-30 s news puzzle and the 44 s code puzzle hold far better (57-59%) than the 64-72 s Napoleon parts (23-24%).
+- Views are flat: TikTok best 360, Facebook best 291. No video over 1,000.
+- Today: Amundsen letter (short15, 50.6 s, one twist, real period photos, question + tease). Longer than the 35-45 s aim; compare its % with Colosseum and Marconi.
+- Monetisation 12-13: YouTube subscribers 15 (500 / 1,000 needed). Shorts views 90 d under 1,000 in Metricool's partial daily rows, per-video rows empty (3M / 10M needed; check Studio). Facebook monetisation status unknown.
+- Metricool quota: 14 December posts including 12-13 18:30; 6 left for 14-31 Dec (18 days).
+- Checkpoint 12-28: on course to trigger (no video over 1,000 views; typical watch well under 40%).
 
 ## Update 2026-12-12 (Metricool, 30 days; watch % = average watch / length)
 | Video | Length | TikTok views / avg / % | Facebook views / avg / % |
