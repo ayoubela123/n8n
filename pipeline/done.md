@@ -21,3 +21,5 @@ PROMISED NEXT (teased at the end of the Maurienne video): Amundsen's letter left
 
 Amundsen's letter left at the South Pole for Scott to forward (Dec 1911, 115th anniversary); found in Scott's last camp, reached King Haakon VII May 1913 - scheduled 2026-12-13 18:30
 PROMISED NEXT (teased at the end of the Amundsen video, "twelve seconds that changed the sky"): Wright brothers' first flight, 17 Dec 1903. Make it on a free non-Napoleon slot, ideally 16 or 17 Dec.
+
+Napoleon Part 4 (Brumaire to coronation, NEW LOOK: B&W newsreel + red accent, slower voice 0.88) - scheduled 2026-12-14 18:30. Next: Part 5 Emperor at war (Austerlitz etc). Ayoub rule: post without asking.
