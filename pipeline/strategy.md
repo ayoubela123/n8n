@@ -1,4 +1,11 @@
-# Strategy (last updated 2026-12-13, about 14:45 Toronto)
+# Strategy (last updated 2026-12-15, 14:15 Toronto)
+
+## Update 2026-12-15 (Metricool, 30 days)
+- Per-video TikTok rows (views / avg watch s): top views 361 (avg 10 s), 296 (15 s), 264 (17 s); best watch time 26 s on the padlock video (158 views). No video over 1,000 views on any network (TikTok max ~361, Facebook max ~291).
+- Facebook daily rows: 100-290 views per video, avg watch 4-16 s. YouTube: subscribers 15 (flat since 12-05); daily YouTube views peaked at 78 on 12-08, otherwise under 45.
+- Today's video: Wright first flight (short16, 50 s, 4 PD photos, 57 vs 59 s telegram discrepancy, question ending + glider tease). Longer than the 29-35 s winners; compare its % to Colosseum/Marconi.
+- Monetisation 12-15: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- CHECKPOINT 12-28: still on course to trigger (no video over 1,000 views, typical watch under 40%). Recommend preparing a change of angle (shorter 25-30 s puzzle format only, one object, no series).
 
 ## Update 2026-12-13 (Metricool, 30 days; watch % = average watch / length)
 | Video | Length | TikTok views / avg / % | Facebook views / avg / % |
