@@ -29,3 +29,6 @@ Rejected: archive.org 010074-001 (waves home movie) - no licence field, not used
 - Victoria Daily Times, 9 March 1912, archive.org/details/victoriadailytimes19120309, page 1 (published before 1931, US public domain)
 - Map: Natural Earth land data (public domain) via world-atlas 2.0.2; Ross Ice Shelf outline hand-drawn, approximate
 - Rejected: "The Great White Silence" colourised upload on archive.org (restoration rights unclear)
+
+## short16 Wright first flight (2026-12-15)
+No video footage. Photos (all Wikimedia Commons, licence shown on file page as public domain): File:First flight2.jpg; File:1903 Wright Flyer end of final flight 17 December 1903.jpg; File:WrightFlyer4thFlight.jpg; File:1902-10-10 KittyHawk WilburWrightGliding.jpg (https://commons.wikimedia.org/wiki/File:<name>). Facts: NPS places/3-four-powered-flights and articles/wrightflyer; LOC today-in-history/december-17 (telegram text, 57 s vs NPS 59 s).
