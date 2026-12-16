@@ -1,4 +1,20 @@
-# Strategy (last updated 2026-12-15, 14:15 Toronto)
+# Strategy (last updated 2026-12-16, 14:25 Toronto)
+
+## Update 2026-12-16 (Metricool, 30 days; watch % = average watch / length)
+| Video | Length | TikTok views / avg / % |
+|---|---|---|
+| Wright 12-15 | 50 s | 160 / 14 s / 28% |
+| Napoleon P4 12-14 | 81 s | 182 / 8 s / 10% |
+| Amundsen 12-13 | 50 s | 205 / 10 s / 20% |
+| Maurienne 12-13 | 55 s | 211 / 12 s / 22% |
+| Napoleon P3 12-11 | 72 s | 167 / 17 s / 24% |
+| Marconi 12-10 | 34 s | 208 / 13 s / 38% |
+| Colosseum 12-08 | 28 s | 298 / 15 s / 54% |
+- Pattern holds: 28-44 s videos with one object/puzzle keep 38-59%; 50-81 s videos keep 10-28%. Best-ever TikTok views 361; Facebook 100-290 per video, 4-16 s average watch. No video over 1,000 views on any network. YouTube subscribers 15 (flat since 12-05); per-video YouTube rows are empty in Metricool.
+- Today: Boston Tea Party (short17, 46 s, 253rd anniversary). Hook = padlock twist, 4 shots per ~11 s beat (cut every 2-3 s), 2 reference beats (Smithsonian, History.com), no footage. Compare its % with Colosseum/Marconi.
+- Monetisation 12-16: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- Metricool quota: 15 posts Dec 1-15, today's makes 16; 4 left for 17-31 Dec.
+- CHECKPOINT 12-28: on course to trigger (no video over 1,000 views; typical watch under 40%). Recommend now: only 25-35 s single-object puzzles, no series, and test one non-history-adjacent hook.
 
 ## Update 2026-12-15 (Metricool, 30 days)
 - Per-video TikTok rows (views / avg watch s): top views 361 (avg 10 s), 296 (15 s), 264 (17 s); best watch time 26 s on the padlock video (158 views). No video over 1,000 views on any network (TikTok max ~361, Facebook max ~291).
