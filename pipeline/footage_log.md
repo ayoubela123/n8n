@@ -32,3 +32,9 @@ Rejected: archive.org 010074-001 (waves home movie) - no licence field, not used
 
 ## short16 Wright first flight (2026-12-15)
 No video footage. Photos (all Wikimedia Commons, licence shown on file page as public domain): File:First flight2.jpg; File:1903 Wright Flyer end of final flight 17 December 1903.jpg; File:WrightFlyer4thFlight.jpg; File:1902-10-10 KittyHawk WilburWrightGliding.jpg (https://commons.wikimedia.org/wiki/File:<name>). Facts: NPS places/3-four-powered-flights and articles/wrightflyer; LOC today-in-history/december-17 (telegram text, 57 s vs NPS 59 s).
+
+## Still images, Boston Tea Party 1773 (short17, 2026-12-16; no footage used). Licence lines from Commons extmetadata
+- Boston_Tea_Party_Currier_colored.jpg: N. Currier, 1846 (Springfield Museums copy), licence "Public domain"
+- Destruction_of_tea_at_Boston_Harbor_LCCN91795889.jpg: N. Currier (Firm), 1846, Library of Congress, licence "Public domain"
+- Letter from Royal Governor Thomas Hutchinson ... Old South Meeting House ... DSC05833.jpg: 1773 document, photo by Daderot, licence "Public domain"
+Graphics (chest grid, counter, padlock, quote card, timeline) are our own illustrations; padlock is labelled ILLUSTRATION.

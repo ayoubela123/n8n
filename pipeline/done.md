@@ -24,3 +24,5 @@ PROMISED NEXT (teased at the end of the Amundsen video, "twelve seconds that cha
 
 Napoleon Part 4 (Brumaire to coronation, NEW LOOK: B&W newsreel + red accent, slower voice 0.88) - scheduled 2026-12-14 18:30. Next: Part 5 Emperor at war (Austerlitz etc). Ayoub rule: post without asking.
 Wright brothers first flight, 17 Dec 1903 (123rd anniversary): 4 flights, telegram says 57 s vs 59 s - scheduled 2026-12-15 18:30 (short16). Promised next: the 1902 glider.
+
+Boston Tea Party, 16 Dec 1773 (253rd anniversary): 342 chests / 90,000+ lb destroyed, a broken padlock was replaced, name "Boston Tea Party" first in print 1825 (Smithsonian Magazine, History.com) - scheduled 2026-12-16 18:30 (short17, 46 s, 6 beats, hook frame 0). PROMISED NEXT (end line): the Wright brothers' 1902 glider.
