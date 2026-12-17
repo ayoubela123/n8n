@@ -1,4 +1,11 @@
-# Strategy (last updated 2026-12-16, 14:25 Toronto)
+# Strategy (last updated 2026-12-17, 14:15 Toronto)
+
+## Update 2026-12-17 (Metricool, 30 days)
+- No new per-video rows since 12-16: TikTok best still 361 views, Facebook 100-300 views per video, avg watch 4-16 s. No video over 1,000 views on any network. YouTube subscribers 15 (flat since 12-05); YouTube daily views 0-8 since 12-10.
+- Today's run: slot 12-17 18:30 was free (nothing scheduled 12-17 to 12-19). Planned the promised Wright 1902 glider short (single source so far: Wikipedia citing NASM; rudder fix ready 6 Oct 1902, 19 Sep-24 Oct flights, 1,000+ glides per Combs). Build NOT done: the page-reader agents were blocked by an unanswered permission prompt, Wikimedia rate-limited the proxy (429), and auto mode blocked further direct fetching of the NPS/NASM/LoC pages. No second source and no licence-verified photos, so no video was made or scheduled.
+- Metricool quota: 17 December posts incl. 12-16; 3 left for 17-31 Dec if 12-17 stays empty (limit 20).
+- Monetisation 12-17: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- CHECKPOINT 12-28: on course to trigger (no video over 1,000 views; typical watch under 40%). Recommend change of angle: 25-35 s single-object puzzles, no series, test a non-history-adjacent hook.
 
 ## Update 2026-12-16 (Metricool, 30 days; watch % = average watch / length)
 | Video | Length | TikTok views / avg / % |
