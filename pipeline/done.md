@@ -26,3 +26,5 @@ Napoleon Part 4 (Brumaire to coronation, NEW LOOK: B&W newsreel + red accent, sl
 Wright brothers first flight, 17 Dec 1903 (123rd anniversary): 4 flights, telegram says 57 s vs 59 s - scheduled 2026-12-15 18:30 (short16). Promised next: the 1902 glider.
 
 Boston Tea Party, 16 Dec 1773 (253rd anniversary): 342 chests / 90,000+ lb destroyed, a broken padlock was replaced, name "Boston Tea Party" first in print 1825 (Smithsonian Magazine, History.com) - scheduled 2026-12-16 18:30 (short17, 46 s, 6 beats, hook frame 0). PROMISED NEXT (end line): the Wright brothers' 1902 glider.
+
+- 2026-12-18: Napoleon Part 5 (Austerlitz ponds: claimed 2,000 drowned vs 2-3 men found; illustrations only, Wikimedia blocked in that session) - Metricool DRAFT 474756894 for 2026-12-18 18:30, waits on Ayoub yes. Next: Part 6 Tilsit raft.
