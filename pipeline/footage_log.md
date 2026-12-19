@@ -38,3 +38,8 @@ No video footage. Photos (all Wikimedia Commons, licence shown on file page as p
 - Destruction_of_tea_at_Boston_Harbor_LCCN91795889.jpg: N. Currier (Firm), 1846, Library of Congress, licence "Public domain"
 - Letter from Royal Governor Thomas Hutchinson ... Old South Meeting House ... DSC05833.jpg: 1773 document, photo by Daderot, licence "Public domain"
 Graphics (chest grid, counter, padlock, quote card, timeline) are our own illustrations; padlock is labelled ILLUSTRATION.
+
+## short18 First crossword (2026-12-19). No footage; one image
+- File:First crossword.png, Wikimedia Commons, licence "Public domain" (extmetadata), artist Arthur Wynne, source New York World 21 Dec 1913. It is a RE-CREATION of the original (uploader Michael J, en.wikipedia); differences from the original (font, spelling fixes in labels 4-5 and 9-25 per sanasepot.fi) - labelled "re-creation" on screen.
+- Masthead, calendar, type-tile, mosaic and snow scenes are our own illustrations, labelled ILLUSTRATION. Sources: Smithsonian Magazine (Greg Daugherty, 16 Dec 2013), PBS Masterpiece crossword trivia, Guinness World Records, Columbia library blog (20 Dec 2021).
+- Wikimedia search was overloaded (429 / cirrussearch busy); only one image licence-verified, so the montage uses it with crops plus illustrations.

@@ -1,4 +1,13 @@
-# Strategy (last updated 2026-12-17, 14:15 Toronto)
+# Strategy (last updated 2026-12-19, 14:10 Toronto)
+
+## Update 2026-12-19 (Metricool, 30 days)
+- TikTok views per video (30 d): max 362 (Buto/Blue Marble era), recent: Wright 162-163, Napoleon P4 182, Amundsen 208, Maurienne 211, Colosseum 298, padlock 158. Average watch 4-26 s. No video over 1,000 views on TikTok (max 362) or Facebook (max 291, 100-290 range). TikTok watch share is the only retention signal (Colosseum 54-59%, padlock 59%, long Napoleon parts 10-24%).
+- YouTube: subscribers 15 (flat since 12-05); daily views 0-25 since 12-10 (78 on 12-08). Per-video YouTube rows (YTVV06/08) empty again.
+- Today: short18 first crossword (45.5 s, one object, one twist). Slightly over the 25-35 s aim because 7 sentences at storyteller pace; compare % with Colosseum.
+- Monetisation 12-19: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- Metricool quota: 17 posts by 12-16, plus Napoleon P5 12-18 = 18, today's = 19; Napoleon P6 draft (12-22) would be the 20th. NO room left for Dec 23-31 unless Ayoub upgrades or drops a post.
+- CHECKPOINT 12-28: will trigger (no video over 1,000 views; typical watch under 40%). Recommend change of angle: 25-30 s single-object puzzles, no series, no Napoleon parts (10-24% watch), test a non-history-adjacent hook. Ayoub: check YouTube Studio "viewed vs swiped away".
+
 
 ## Update 2026-12-17 (Metricool, 30 days)
 - No new per-video rows since 12-16: TikTok best still 361 views, Facebook 100-300 views per video, avg watch 4-16 s. No video over 1,000 views on any network. YouTube subscribers 15 (flat since 12-05); YouTube daily views 0-8 since 12-10.
