@@ -1,4 +1,12 @@
-# Strategy (last updated 2026-12-19, 14:10 Toronto)
+# Strategy (last updated 2026-12-20, 14:20 Toronto)
+
+## Update 2026-12-20 (Metricool, 30 days)
+- TikTok views per video 11 to 362 (best 362 Buto-era; recent 158-298); average watch 4-21 s. Facebook 104-435 views per day-row (one 435), avg watch 4-16 s. No video over 1,000 views on any network. YouTube subscribers 15 (flat since 12-05); daily YouTube views 0-25 since 12-10 (78 on 12-08). Per-video YouTube rows (YTVV06/08) empty.
+- Today: Christmas Truce football myth (short19, 46 s, one hook, 3 attributed sources, photo + typeset cards, no footage). Longer than the 25-35 s aim because of 8 sentences; compare TikTok % with Colosseum (54-59%).
+- Monetisation 12-20: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- Metricool quota: today's post is the 20th of December. Napoleon Part 6 draft (12-22) cannot be scheduled this month unless Ayoub upgrades or a post is dropped.
+- CHECKPOINT 12-28: will trigger (no video over 1,000 views, typical watch under 40%). Recommend change of angle: 25-30 s single-object puzzles, no series, no Napoleon parts (10-24% watch), test a non-history-adjacent hook.
+- Tooling note: Wikimedia API rate-limits the shared proxy (429); thumb URLs via upload.wikimedia.org/.../thumb/ worked when the API/original did not.
 
 ## Update 2026-12-19 (Metricool, 30 days)
 - TikTok views per video (30 d): max 362 (Buto/Blue Marble era), recent: Wright 162-163, Napoleon P4 182, Amundsen 208, Maurienne 211, Colosseum 298, padlock 158. Average watch 4-26 s. No video over 1,000 views on TikTok (max 362) or Facebook (max 291, 100-290 range). TikTok watch share is the only retention signal (Colosseum 54-59%, padlock 59%, long Napoleon parts 10-24%).
