@@ -1,4 +1,10 @@
-# Strategy (last updated 2026-12-20, 14:20 Toronto)
+# Strategy (last updated 2026-12-21, 14:00 Toronto)
+
+## Update 2026-12-21 (Metricool, 30 days)
+- TikTok: 23 videos, views 2-362 (median ~200), average watch 5-21 s; none over 1,000. Facebook: 23 videos, 104-436 views (one 436), average watch 4-16 s; none over 1,000. YouTube subscribers 15 (flat since 12-05); daily YouTube views 0-25 since 12-10. Per-video YouTube rows (YTVV06/08) empty again. No new post data beyond the 12-20 Christmas Truce video.
+- SLOT/QUOTA CHECK: no non-draft post is scheduled for 12-21, 12-22 or 12-23 (the only item is the Napoleon Part 6 DRAFT on 12-22). But the Metricool free plan (20 posts/month) is already used up: one post per day 12-01 to 12-20 = 20. A new video today would be the 21st December post, so no video was built this run (it could not be queued). Options for Ayoub: upgrade Metricool, drop/skip a post, or wait until 2026-01-01.
+- Monetisation 12-21: YouTube subs 15 / 500; Shorts 90-day views far under 3M; Facebook monetisation status unknown.
+- CHECKPOINT 12-28: will trigger (no video over 1,000 views, typical watch under 40%). Recommend change of angle: 25-30 s single-object puzzles, no series, no Napoleon parts (10-24% watch), test a non-history-adjacent hook; consider posting every 2-3 days instead of daily to stay inside the plan and invest in quality.
 
 ## Update 2026-12-20 (Metricool, 30 days)
 - TikTok views per video 11 to 362 (best 362 Buto-era; recent 158-298); average watch 4-21 s. Facebook 104-435 views per day-row (one 435), avg watch 4-16 s. No video over 1,000 views on any network. YouTube subscribers 15 (flat since 12-05); daily YouTube views 0-25 since 12-10 (78 on 12-08). Per-video YouTube rows (YTVV06/08) empty.
